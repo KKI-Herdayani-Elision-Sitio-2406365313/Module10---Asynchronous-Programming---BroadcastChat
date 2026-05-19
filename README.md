@@ -39,3 +39,17 @@ Screenshot:
 ![img_6.png](Resources/img_6.png)
 ![img_7.png](Resources/img_7.png)
 
+
+## Experiment 2.3: Small changes, add IP and Port
+
+I added one `format!` line in the server. Before broadcasting a message, the
+server now adds the sender's IP and port to the front of the text. So everyone sees "127.0.0.1:49838: hi".
+
+This is useful because there is no username system yet, so this is a simple
+way to tell who sent what.
+
+![img_8.png](Resources/img_8.png)
+![img_9.png](Resources/img_9.png)
+![img_10.png](Resources/img_10.png)
+![img_11.png](Resources/img_11.png)
+
