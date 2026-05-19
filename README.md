@@ -26,3 +26,16 @@ Screenshot:
 ![img_2.png](Resources/img_2.png)
 ![img_3.png](Resources/img_3.png)
 
+## Experiment 2.2: Modifying port
+
+I changed the port from 2000 to 8080. Two lines needed updating: one in the
+server (`TcpListener::bind`) and one in the client (`ClientBuilder::from_uri`).
+They have to match because they are the two ends of the same connection. The
+app works the same as before, just on a different port.
+
+Screenshot:
+![img_4.png](Resources/img_4.png)
+![img_5.png](Resources/img_5.png)
+![img_6.png](Resources/img_6.png)
+![img_7.png](Resources/img_7.png)
+
